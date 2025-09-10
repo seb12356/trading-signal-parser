@@ -1,0 +1,32 @@
+[
+    {
+        "text": "BUY XAUUSD 1850, TP 1860, SL 1840",
+        "symbol": "XAUUSD",
+        "direction": "BUY",
+        "position_type": "market",
+        "entry": [1850],
+        "tp": [1860],
+        "sl": 1840,
+        "raw": "BUY XAUUSD 1850, TP 1860, SL 1840"
+    },
+    {
+        "text": "SELL EURUSD NOW\nEntry: 1.0950\nTP1: 1.0900\nTP2: 1.0850\nSL: 1.1000",
+        "symbol": "EURUSD",
+        "direction": "SELL",
+        "position_type": "market",
+        "entry": [1.0950],
+        "tp": [1.0900, 1.0850],
+        "sl": 1.1000,
+        "raw": "SELL EURUSD NOW\nEntry: 1.0950\nTP1: 1.0900\nTP2: 1.0850\nSL: 1.1000"
+    },
+    {
+        "text": "gold buy\nTP 1870\nSL 1840",
+        "symbol": "XAUUSD",
+        "direction": "BUY",
+        "position_type": "market",
+        "entry": [],
+        "tp": [1870],
+        "sl": 1840,
+        "raw": "gold buy\nTP 1870\nSL 1840"
+    }
+]

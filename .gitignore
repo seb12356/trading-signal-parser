@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+trained_model/
+data/*.json
+!sample_signals.json
+.DS_Store
+checkpoints/
